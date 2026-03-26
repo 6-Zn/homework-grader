@@ -1,0 +1,33 @@
+# 评分细则示例
+
+course_id: cs101
+course_name: 计算机科学导论
+
+assignments:
+  - id: hw1
+    name: 第1次作业
+    total_score: 100
+    criteria:
+      - name: 代码正确性
+        weight: 60
+        description: 代码能正确运行，输出符合预期
+      - name: 代码风格
+        weight: 20
+        description: 命名规范，注释清晰，结构合理
+      - name: 文档说明
+        weight: 20
+        description: 有必要的文档说明设计思路
+
+  - id: hw2
+    name: 第2次作业
+    total_score: 100
+    criteria:
+      - name: 算法正确性
+        weight: 50
+        description: 算法逻辑正确，边界情况处理得当
+      - name: 时间复杂度
+        weight: 25
+        description: 时间复杂度符合要求
+      - name: 代码实现
+        weight: 25
+        description: 代码实现清晰，无明显bug

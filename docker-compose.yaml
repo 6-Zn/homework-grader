@@ -1,0 +1,28 @@
+services:
+  sandbox:
+    image: python:3.11-slim
+    container_name: homework-sandbox
+    volumes:
+      - ./submissions:/workspace/submissions:ro
+      - ./sandbox-temp:/workspace/temp
+    command: tail -f /dev/null  # 保持容器运行
+    mem_limit: 256m
+    cpus: 1
+    security_opt:
+      - no-new-privileges:true
+    read_only: false
+    tmpfs:
+      - /tmp:size=100M
+
+  # 如果需要编译 C++ 作业
+  cpp-compiler:
+    image: gcc:13
+    container_name: cpp-sandbox
+    volumes:
+      - ./submissions:/workspace/submissions:ro
+      - ./sandbox-temp:/workspace/temp
+    command: tail -f /dev/null
+    mem_limit: 256m
+    cpus: 1
+    security_opt:
+      - no-new-privileges:true

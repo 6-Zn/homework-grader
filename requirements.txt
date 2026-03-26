@@ -1,0 +1,27 @@
+# Core MCP SDK
+mcp>=1.0.0
+
+# Email Server
+imaplib2>=3.6
+email-validator>=2.1
+
+# Parser Server
+pypdf>=4.0
+python-magic>=0.4.27
+Pillow>=10.0
+pdf2image>=1.16
+
+# Vision API
+anthropic>=0.25.0
+
+# Sandbox Server
+docker>=7.0
+
+# Frontend
+streamlit>=1.32
+gradio>=4.0
+
+# Utilities
+python-dotenv>=1.0
+pyyaml>=6.0
+rich>=13.0

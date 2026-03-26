@@ -1,0 +1,26 @@
+# Homework Grader 配置文件
+
+email:
+  imap_host: imap.example.edu
+  imap_port: 993
+  smtp_host: smtp.example.edu
+  smtp_port: 587
+  username: your_email@example.edu
+
+vision_api:
+  provider: anthropic  # anthropic / openai
+  model: claude-sonnet-4-6
+  # 用于处理复杂图表和公式
+
+sandbox:
+  timeout_seconds: 30
+  memory_limit: 256m
+  allowed_languages:
+    - python
+    - cpp
+    - java
+
+grading:
+  # 评分相关配置
+  output_dir: ./results
+  needs_review_threshold: 60  # 低于此分数需要人工审核
